@@ -1,0 +1,40 @@
+{
+    "Session_20250927_232724": [
+        {
+            "text": "i love your job it is perfect",
+            "lang": "en",
+            "translation": "i love your job it is perfect",
+            "emotion": "joy",
+            "emoji": "😃",
+            "confidence": 0.9928695559501648
+        },
+        {
+            "text": "ఈ భోజనం చాలా చెడ్డది",
+            "lang": "te",
+            "translation": "This meal is very bad",
+            "emotion": "disgust",
+            "emoji": "🤢",
+            "confidence": 0.958577573299408
+        }
+    ],
+    "Session_20250927_234835": [],
+    "Session_20250929_130224": [],
+    "Session_20250929_163222": [
+        {
+            "text": "“¡No puedo creer que me haya mentido!”",
+            "lang": "es",
+            "translation": "\"I can't believe I listed!\"",
+            "emotion": "surprise",
+            "emoji": "😲",
+            "confidence": 0.8988174200057983
+        },
+        {
+            "text": "“मैं कल स्टोर गया था।”",
+            "lang": "hi",
+            "translation": "\"I went to the store yesterday.\"",
+            "emotion": "neutral",
+            "emoji": "😐",
+            "confidence": 0.5775861740112305
+        }
+    ]
+}
